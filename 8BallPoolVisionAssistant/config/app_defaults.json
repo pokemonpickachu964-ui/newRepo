@@ -1,0 +1,46 @@
+{
+  "_comment": "Default application settings. The running application stores the user's actual settings in %LOCALAPPDATA%\\8BallPoolVisionAssistant\\settings.json and calibration profiles in %LOCALAPPDATA%\\8BallPoolVisionAssistant\\calibration.",
+  "overlay": {
+    "topmost": true,
+    "clickThrough": true,
+    "locked": false,
+    "opacity": 1.0,
+    "showTable": true,
+    "showPockets": true,
+    "showBalls": true,
+    "showTrajectories": true,
+    "showMarkers": true,
+    "showCueOutline": true
+  },
+  "capture": {
+    "source": "screen",
+    "monitorIndex": 0,
+    "windowTitle": "",
+    "detectionFps": 12
+  },
+  "calibration": {
+    "profile": "default",
+    "minimumAutomaticConfidence": 0.35,
+    "_note": "A complete manual calibration always overrides automatic detection. Pocket positions are never taken from the dataset - the supplied dataset has no pocket annotations."
+  },
+  "detection": {
+    "mode": "automatic",
+    "device": "auto",
+    "minimumConfidence": 0.35,
+    "useTrainedModel": true
+  },
+  "shot": {
+    "shotType": "automatic",
+    "powerFraction": 0.6,
+    "spinX": 0.0,
+    "spinY": 0.0,
+    "speedPreset": "Medium",
+    "qualityPreset": "Balanced"
+  },
+  "hotkeys": {
+    "toggleOverlay": "Ctrl+Shift+F9",
+    "toggleClickThrough": "Ctrl+Shift+F10",
+    "toggleLock": "Ctrl+Shift+F11"
+  },
+  "scope": "Screen capture and image processing only. No game memory access, no injection, no hooks, no automated input."
+}

@@ -1,0 +1,22 @@
+<Window x:Class="PoolVision.Desktop.Overlay.OverlayWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="8 Ball Pool Vision Assistant - Overlay"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        Topmost="True"
+        ShowInTaskbar="False"
+        ResizeMode="NoResize"
+        ShowActivated="False"
+        Focusable="False"
+        WindowStartupLocation="Manual">
+    <!-- GPU-accelerated drawing layer (WPF renders on the GPU where available) -->
+    <Grid x:Name="RootGrid" Background="Transparent">
+        <Canvas x:Name="DrawCanvas"
+                Background="Transparent"
+                RenderOptions.EdgeMode="Unspecified"
+                SnapsToDevicePixels="False"
+                IsHitTestVisible="True"/>
+    </Grid>
+</Window>

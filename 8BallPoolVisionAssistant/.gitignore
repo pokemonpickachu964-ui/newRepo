@@ -1,0 +1,22 @@
+# build output
+bin/
+obj/
+dist/
+*.user
+*.suo
+.vs/
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# generated datasets and training runs (large, reproducible)
+Dataset/yolo/
+Dataset/runs/
+
+# trained weights (large; produced by scripts/train_model.ps1)
+VisionEngine/models/weights/*.pt
+
+# local calibration/settings live in %LOCALAPPDATA%, never in the repository
+*.local.json

@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>12</LangVersion>
+    <RootNamespace>PoolVision.Desktop</RootNamespace>
+    <AssemblyName>8BallPoolVisionAssistant</AssemblyName>
+    <!-- Handle DPI explicitly per monitor so the overlay aligns with the game -->
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <AssemblyTitle>8 Ball Pool Vision Assistant</AssemblyTitle>
+    <Product>8 Ball Pool Vision Assistant</Product>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PhysicsEngine\PhysicsEngine.csproj" />
+    <ProjectReference Include="..\TrajectoryEngine\TrajectoryEngine.csproj" />
+    <ProjectReference Include="..\VisionEngine\VisionBridge\VisionBridge.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\config\**\*.json" CopyToOutputDirectory="PreserveNewest" LinkBase="config" />
+  </ItemGroup>
+
+</Project>

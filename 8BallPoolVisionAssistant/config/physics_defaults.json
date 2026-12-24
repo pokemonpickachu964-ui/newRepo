@@ -1,0 +1,35 @@
+{
+  "_comment": "Reference-derived physics defaults. CONFIRMED values come from src/Prediction.cpp, src/Ball.h, src/TableInfo.h and src/const.h. Values marked ESTIMATED are not present in the supplied source (the original reads them from game memory) and must be calibrated against observed gameplay. See Documentation/PHYSICS_AUDIT.md.",
+  "confirmed": {
+    "ballRadius": 3.800475,
+    "tableWidth": 254.0,
+    "tableHeight": 127.0,
+    "pocketRadius": 8.0,
+    "tick": 0.005,
+    "slipFrictionLinear": 0.00145772594752187,
+    "slipFrictionCoeff": 196.0,
+    "rollingDeceleration": 10.878,
+    "spinVelCouple": 2.5,
+    "verticalSpinDecayRate": 9.8,
+    "cushionNormalReflect": 0.804,
+    "cushionSpinCouple1": 0.54,
+    "cushionSpinCouple2": 2.5,
+    "cushionNormalSpeedFactor": 0.4,
+    "pocketAttractCoeff": 120.0,
+    "pocketFallPullCoeff": 1.5,
+    "ballRestitution": 1.0
+  },
+  "estimated": {
+    "_note": "Not available in the supplied source. The original author's own comment on maximumPower reads '// not really exact'. Calibrate these with the observed-speed measurement and the Validation page.",
+    "maxCueSpeedMedium": 320.0,
+    "maxCueSpeedLow": 200.0,
+    "maxCueSpeedHigh": 460.0,
+    "maxCueSpin": 1.0,
+    "pocketPositions": "RECONSTRUCTED - in the running application these come from the user's calibration markers P1-P6"
+  },
+  "qualityPresets": {
+    "Balanced": 1,
+    "High Accuracy": 4,
+    "Maximum Detail": 8
+  }
+}
